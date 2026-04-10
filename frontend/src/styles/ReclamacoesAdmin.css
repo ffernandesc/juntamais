@@ -1,0 +1,82 @@
+/* Barra de categorias */
+.categoria-barra {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px 0;
+  }
+  
+  .categoria-botao {
+    padding: 10px 25px;
+    font-size: 14px;
+    font-family: 'Inter', sans-serif;
+    background-color: #e0e7ff;
+    color: #4292EE;
+    border: 2px solid #4292EE;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .categoria-botao:hover {
+    background-color: #c7d2fe;
+  }
+  
+  .categoria-botao.ativo {
+    background-color:#4292EE;
+    color: white;
+  }
+  
+  /* Cartão da reclamação */
+  .reclamacao-card {
+    background-color: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 700px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  }
+  
+  /* Botões na secção admin */
+  .botoes-admin {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .botoes-admin select {
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #4292EE;
+    border-radius: 10px;
+    font-family: 'Inter', sans-serif;
+    color: #4292EE;
+    background-color: #e0e7ff;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+  .botoes-admin select:focus {
+    outline: none;
+    border-color: #4292EE;
+  }
+  
+  .botoes-admin button {
+    background-color: #4292EE;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .botoes-admin button:hover {
+    background-color: #4292EE;
+  }
+  

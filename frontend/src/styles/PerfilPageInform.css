@@ -1,0 +1,93 @@
+.tab-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.tab-bar {
+  display: flex;
+  background-color: #f3f4f6;
+  border-radius: 20px;
+  overflow-x: auto;
+  padding: 4px;
+  gap: 4px;
+  max-width: 90vw;
+}
+
+.tab-button {
+  min-width: 110px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  font-weight: bold;
+  cursor: pointer;
+  color: black;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.tab-button.active {
+  background-color: #f7b7a3;
+}
+
+.perfil-rating-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 1rem;
+  height: 32px;
+}
+
+.reclamacoes-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-top: 20px;
+  width: 100%;
+}
+
+
+.reclamacao-card {
+  width: 90%;
+  max-width: 842px;
+  height: auto;
+  min-height: 300px;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.service-status-label {
+  font-weight: bold;
+  color: #4292EE;
+  font-size: 14px;
+}
+.imagem-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.mensagem-conclusao {
+  font-size: 14px;
+  color: #007b4e;
+  margin-top: 6px;
+}
+
+
+/* Responsivo para ecrãs pequenos */
+@media (max-width: 768px) {
+  .tab-bar {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .reclamacao-card {
+    min-height: 200px;
+    font-size: 14px;
+  }
+}

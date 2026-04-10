@@ -1,0 +1,18 @@
+#user-img {
+    border-radius: 50%;
+    height: 2em;
+    width: 2em; 
+    object-fit: cover; 
+}
+
+#headline-row{
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-10-inner);
+}
+
+#headline-row h2{
+    font-family: var(--font-family);
+    font-size: 0.875rem;
+    font-weight: 600;
+}

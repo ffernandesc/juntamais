@@ -1,0 +1,50 @@
+.filter-bar-container {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    justify-content: flex-start;
+    -webkit-overflow-scrolling: touch; 
+}
+
+.filter-bar {
+    display: flex;
+    border-radius: var(--border-radius-20);
+    min-width: 100%; 
+    gap: var(--spacing-10-inner);
+    flex-shrink: 0; 
+}
+
+.tab-item {
+    flex: 0 0 auto;
+    padding: var(--spacing-10-inner) var(--spacing-20-inner);
+    text-align: center;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 0.875rem;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: var(--border-radius-20);
+    white-space: nowrap;
+    user-select: none;
+}
+
+.tab-item.active {
+    background-color: var(--secondary-color);
+}
+
+.tab-item:not(.active):hover {
+    background-color: var(--light-gray-color);
+}
+
+@media only screen and (max-width: 768px) {
+    .filter-bar {
+        min-width: 100%;
+    }
+}
+
+@media only screen and (max-width: 576px) {
+    .filter-bar {
+        min-width: 100%;
+    }
+}

@@ -1,0 +1,514 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+.listar-eventos-container {
+  padding: 2rem;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.filtro-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.filtro-container select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.eventos-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.evento-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: box-shadow 0.3s ease;
+}
+
+.evento-card:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.evento-header {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e9ecef;
+  cursor: pointer;
+  font-weight: 600;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.evento-detalhes {
+  padding: 1rem 1.5rem;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+}
+
+.evento-detalhes p {
+  margin: 0.5rem 0;
+}
+
+.lista-participantes {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.5rem;
+}
+
+.lista-participantes li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: space-between;
+  background-color: #f8f9fa;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.tag.inscrito {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.tag.aguardando_pagamento {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.btn-editar {
+  background-color: #007bff;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-editar:hover {
+  background-color: #0056b3;
+}
+
+.btn-eliminar {
+  background-color: #ff0000;
+  color: white;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-eliminar:hover {
+  background-color: #b30000;
+}
+
+
+.btn-mini {
+  border: none;
+  border-radius: 4px;
+  padding: 0.3rem 0.6rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  margin-left: 0.4rem;
+}
+
+.btn-mini.verde {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn-mini.verde:hover {
+  background-color: #218838;
+}
+
+.btn-mini.vermelho {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-mini.vermelho:hover {
+  background-color: #c82333;
+}
+
+.adicionar-evento-botao {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #007bff;
+  color: white;
+  font-size: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.adicionar-evento-botao:hover {
+  background-color: #0056b3;
+}
+
+.adicionar-evento-botao .cruz {
+  font-weight: bold;
+  line-height: 1;
+}
+/* === RESPONSIVO === */
+@media (max-width: 768px) {
+  .listar-eventos-container {
+    padding: 1rem;
+  }
+
+  .filtro-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .evento-header {
+    flex-direction: column;
+    align-items: flex-start;
+    font-size: 1rem;
+  }
+
+  .evento-header button {
+    width: 100%;
+    margin-top: 0.4rem;
+  }
+
+  .lista-participantes li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.3rem;
+    font-size: 0.9rem;
+  }
+
+  .btn-mini {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+  }
+
+  .adicionar-evento-botao {
+    width: 60px;
+    height: 60px;
+    font-size: 36px;
+    margin: 10px;
+  }
+
+  
+}
+
+@media (max-width: 480px) {
+  .evento-header {
+    font-size: 0.95rem;
+  }
+
+  .btn-editar,
+  .evento-header button {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .evento-detalhes p,
+  .lista-participantes li {
+    font-size: 0.85rem;
+  }
+
+  .tag {
+    font-size: 0.75rem;
+    padding: 0.2rem 0.5rem;
+  }
+
+
+  .filtro-float {
+  position: relative;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.filtro-icon {
+  font-size: 1.4rem;
+  color: #007bff;
+  margin-top: 0.4rem;
+}
+
+.filtro-box {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  padding: 1rem 1.2rem;
+  min-width: 230px;
+}
+
+.filtro-box strong {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.filtro-opcao {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ordenacao-botoes button {
+  background: none;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  margin: 0 0.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.ordenacao-botoes button.ativo {
+  background-color: #007bff;
+  color: white;
+}
+
+.ordenacao-botoes button:hover {
+  background-color: #e0e0e0;
+}
+
+.filtro-opcao.toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 42px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 34px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #007bff;
+}
+
+input:checked + .slider:before {
+  transform: translateX(18px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+}
+.filtro-float {
+  position: relative;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.filtro-icon {
+  font-size: 1.4rem;
+  color: #007bff;
+  margin-top: 0.4rem;
+}
+
+.filtro-box {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  padding: 1rem 1.2rem;
+  min-width: 230px;
+}
+
+.filtro-box strong {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+}
+
+.filtro-opcao {
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ordenacao-botoes button {
+  background: none;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  margin: 0 0.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.ordenacao-botoes button.ativo {
+  background-color: #007bff;
+  color: white;
+}
+
+.ordenacao-botoes button:hover {
+  background-color: #e0e0e0;
+}
+
+.filtro-opcao.toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Toggle Switch */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 42px;
+  height: 24px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  background-color: #ccc;
+  border-radius: 34px;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transition: 0.4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #007bff;
+}
+
+input:checked + .slider:before {
+  transform: translateX(18px);
+}
+
+.slider.round {
+  border-radius: 34px;
+}
+
+.botao-filtro-toggle {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: 1000;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.botao-filtro-toggle:hover {
+  background-color: #0056b3;
+}
+
+.btn-perfil {
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  border: none;
+  background-color: #6c757d;
+  color: white;
+  border-radius: 6px;
+  width: fit-content;
+  max-width: 120px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-perfil:hover {
+  background-color: #5a6268;
+}

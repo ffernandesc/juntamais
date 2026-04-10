@@ -1,0 +1,26 @@
+﻿.death-card-grid {
+    display: grid;
+    gap: 2rem;
+    padding: 2rem 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  @media (max-width: 600px) {
+    .death-card-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (min-width: 601px) and (max-width: 1024px) {
+    .death-card-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  @media (min-width: 1025px) {
+    .death-card-grid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  

@@ -1,0 +1,236 @@
+.reclamacao-container {
+  background-color: #C0C0C0;
+  min-height: 100vh;
+  padding: 2rem 1rem;
+}
+
+.reclamacao-box {
+  width: 100%;
+  max-width: 842px;
+  background-color: #f3f4f6;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 2rem auto;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.reclamacao-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: black;
+  margin-bottom: 1.5rem;
+}
+
+.reclamacao-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.input-nome,
+.select-categoria {
+  width: 270px;
+  height: 40px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #F7B7A3;
+  border-radius: 5px;
+  padding-left: 10px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #000;
+  outline: none;
+}
+
+.select-categoria {
+  width: 270px;
+}
+
+.publicar-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 1.2rem;
+  justify-content: flex-end;
+}
+
+.publicar-label {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  color: #000;
+}
+
+.publicar-btn {
+  width: 35px;
+  height: 17px;
+  border-radius: 10px;
+  border: none;
+  background-color: #ddd;
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #000;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.publicar-btn.active {
+  background-color: #F7B7A3;
+  color: #ffffff;
+}
+
+.textarea-descricao {
+  width: 100%;
+  max-width: 802px;
+  height: 175px;
+  border: none;
+  border-bottom: 1px solid #f7b7a3;
+  border-radius: 5px;
+  background-color: #f3f4f6;
+  padding: 10px;
+  resize: none;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+}
+
+.upload-label {
+  display: flex;
+  align-items: center;
+  background-color: #f3f4f6;
+  border-radius: 5px;
+  border-bottom: 1px solid #F7B7A3;
+  height: 40px;
+  padding: 0 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  color: #999;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 0.5rem;
+}
+
+.clip-icon-inside {
+  width: 14px;
+  height: 14px;
+  background-color: transparent;
+  margin-left: 10px;
+}
+
+.file-name {
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+  color: #333;
+  background-color: transparent;
+  margin-bottom: 1rem;
+}
+
+.button-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.cancel-button,
+.submit-button {
+  height: 40px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+.cancel-button {
+  width: 110px;
+  background-color: #d9d9d9;
+  border-radius: 10px;
+  color: #000;
+}
+
+.cancel-button:hover {
+  background-color: #bdbdbd;
+}
+
+.submit-button {
+  width: 220px;
+  background-color: #F7B7A3;
+  border-radius: 20px;
+  color: white;
+}
+
+.submit-button:hover {
+  background-color: #f5a28e;
+}
+
+.input-foto-hidden {
+  display: none;
+}
+
+.selected-categoria {
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #f7b7a3;
+  border-radius: 5px;
+  font-size: 14px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 270px;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+.reset-categoria {
+  background: transparent;
+  border: none;
+  color: #f7b7a3;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.reclamacao-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.pedido-edicao-wrapper {
+  margin-top: 10px;
+  background-color: #fff3cd;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.reclamacao-pedido-edicao {
+  color: #856404;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.motivo-pedido-edicao {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+
+

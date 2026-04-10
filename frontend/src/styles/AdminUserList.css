@@ -1,0 +1,71 @@
+.admin-container {
+    padding: 30px 60px;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f0f2;
+    min-height: 100vh;
+  }
+  
+  .admin-header {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 20px;
+  }
+  
+  .admin-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+  }
+  
+  .admin-table th {
+    text-align: left;
+    padding: 12px 20px;
+    color: #555;
+    font-weight: 600;
+  }
+  
+  .admin-table td {
+    padding: 14px 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    color: #333;
+    vertical-align: middle;
+  }
+  
+  .admin-table td a {
+    color: #3399ff;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  
+  .admin-table td a:hover {
+    text-decoration: underline;
+  }
+  
+  .admin-table button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0 4px;
+    cursor: pointer;
+  }
+  
+  .admin-approve {
+    background-color: #45c945;
+    color: white;
+  }
+  
+  .admin-reject {
+    background-color: #dc3d3d;
+    color: white;
+  }
+  
+  .admin-empty {
+    text-align: center;
+    color: #888;
+    margin-top: 20px;
+  }
+  

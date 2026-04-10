@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --primary-color: #4292EE;
+    --secondary-color: #F7B7A3;
+    --background-color: #EFF0F2;
+    --primary-color-20-opacity: rgba(66, 146, 238, 0.2);
+    --secondary-color-20-opacity: rgba(247, 183, 163, 0.2);
+    --card-background-color: #F3F4F6;
+
+    --text-color: #000000;
+    --light-gray-color: #D9D9D9;
+    --lighter-gray--color: #C0C0C0;
+
+    --font-family: 'Inter', sans-serif;
+
+    --font-size-h3: 0.75rem;
+    --font-size-h4: 0.875rem;
+
+    --spacing-20: 1.25rem;
+    --spacing-10: 0.625rem;
+
+    --spacing-20-inner: 1.25em;
+    --spacing-10-inner: 0.625em;
+    --spacing-12-inner: 0.75em;
+
+    --border-radius-10: 0.625em;
+    --border-radius-20: 1.25em;
+    --border-radius-30: 1.875em;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+main {
+    width: 50%;
+    margin: 0 auto;
+}
+
+.container {
+    align-items: center;
+    width: 95%;
+    margin: 0 auto;
+}
+
+h1 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+h2, p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+
+h3 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 0.85rem;
+}
+
+img{
+    object-fit: cover;
+    border-radius: var(--spacing-10-inner);
+}
+
+.icon-button {
+    width: 3rem;
+    height: 3rem;
+    background-color: #4e8df5;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: fixed;
+    bottom: 1rem;
+    z-index: 1000;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.icon-button.visible {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+@media only screen and (max-width: 575px) {
+    main {
+      width: 100%;
+      margin: 0 auto;
+      height: auto;
+    }
+  }
+  
+  @media only screen and (min-width: 576px) and (max-width: 768px) {
+    main {
+      width: 100%;
+      margin: 0 auto;
+      height: auto;
+    }
+  }
+  
+  @media only screen and (min-width: 769px) and (max-width: 992px) {
+    main {
+      width: 90%;
+      margin: 0 auto;
+      height: auto;
+    }
+  }
+  
+  @media only screen and (min-width: 993px) and (max-width: 1200px) {
+    main {
+      width: 80%;
+      margin: 0 auto;
+      height: auto;
+    }
+  }
+  
+  @media only screen and (min-width: 1201px) and (max-width: 1440px) {
+    main {
+      width: 70%;
+      margin: 0 auto;
+      height: auto;
+    }
+  }
+  
+  @media only screen and (min-width: 1441px) {
+    main {
+      width: 50%;
+      margin: 0 auto;
+      height: auto;
+    }
+  }
+  

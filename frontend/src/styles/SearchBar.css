@@ -1,0 +1,42 @@
+  .search-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      max-width: 300px;
+      width: 100%;
+  }
+
+  img{
+    border-radius: 0px;
+  }
+
+  .search-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      padding: 8px;
+      background-color: transparent;
+  }
+
+  .search-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      border: none;
+      border-radius: 50%;
+      background-color: #ccc;
+      cursor: pointer;
+  }
+
+  .search-button.focused {
+      background-color: var(--secondary-color);
+  }
+
+  @media (max-width: 600px) {
+      .search-bar {
+          max-width: 100%;
+      }
+  }

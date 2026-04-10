@@ -1,0 +1,153 @@
+.card-complaints {
+    background-color: var(--card-background-color);
+    width: 100%;
+    border-radius: var(--spacing-20);
+    padding: var(--spacing-20);
+    overflow: visible;
+    height: auto;
+    background-color: #F3F4F6;
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+#card-complaint-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-10);
+    flex-wrap: wrap;
+}
+
+#card-content-complaint {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--spacing-20);
+}
+
+#card-img-principal {
+    width: 50%;
+    aspect-ratio: 1;
+    border-radius: var(--spacing-10-inner);
+    object-fit: cover;
+    max-width: 100%;
+    height: auto;
+}
+
+#card-content-complaint-row-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-10-inner);
+}
+
+.card-content-complaint-secondary-img {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: var(--spacing-10-inner);
+    object-fit: cover;
+}
+
+#card-content-complaint-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    overflow: hidden;
+}
+
+.carousel-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.carousel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-top: var(--spacing-10-inner);
+}
+
+.carousel-image {
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: var(--spacing-10-inner);
+    object-fit: cover;
+}
+
+.carousel-button {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 1em;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.carousel-button.left {
+    left: var(--spacing-10-inner);
+}
+
+.carousel-button.right {
+    right: var(--spacing-10-inner);
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5em;
+    position: absolute;
+    bottom: var(--spacing-10-inner);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.dot {
+    width: var(--spacing-10-inner);
+    height: var(--spacing-10-inner);
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.dot.active {
+    background-color: #717171;
+}
+
+/* RESPONSIVO */
+@media only screen and (max-width: 768px) {
+    #card-content-complaint {
+        flex-direction: column;
+    }
+
+    #card-img-principal {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    #card-content-complaint-row-images {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .carousel-container {
+        overflow-x: auto;
+    }
+
+    .carousel {
+        flex-direction: row;
+    }
+
+    .carousel-image {
+        width: 100%;
+        height: auto;
+    }
+}
